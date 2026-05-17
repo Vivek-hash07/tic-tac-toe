@@ -77,3 +77,5 @@ src/
 | `npm run build`   | Build for production     |
 | `npm run preview` | Preview production build |
 | `npm run lint`    | Run ESLint               |
+
+Here is the deployed link - "https://tic-tac-toe-ten-khaki-56.vercel.app/"
